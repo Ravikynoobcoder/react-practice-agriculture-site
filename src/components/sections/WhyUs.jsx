@@ -19,7 +19,7 @@ const WhyUs = () => {
             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
             className="text-4xl md:text-6xl font-medium tracking-tighter text-zinc-950 max-w-4xl leading-[1.1] mb-8"
           >
-            Why Choose <span className="text-zinc-300 font-normal"> Terra Cultiva</span>{" "}
+            Why Choose <span className="text-zinc-300 font-normal"> cultivate earth</span>{" "}
             for Your Agricultural Journey? <br />
             Unveilling the Unique Advantages and <span className="text-zinc-300">Sustainable Solutions </span>
           </motion.h2>
@@ -32,7 +32,7 @@ const WhyUs = () => {
               transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
               className="text-xs md:text-sm text-zinc-400 font-medium tracking-tight uppercase"
             >
-              // Discover the Distinct Advantages of Partnering with Terra Cultiva.
+              // Discover the Distinct Advantages of Partnering with cultivate earth.
             </motion.p>
 
             <motion.div

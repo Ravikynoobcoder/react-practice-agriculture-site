@@ -8,7 +8,7 @@ const BottomBar = ({ title }) => {
       </span>
 
       <span className='text-green-900 md:text-lg lg:text-xl lg:tracking-wide space-font font-normal'>
-        Terra Cultiva
+        cultivate earth
       </span>
 
       <span>©{new Date().getFullYear()}</span>

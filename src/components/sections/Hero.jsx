@@ -94,7 +94,7 @@ const Hero = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            Terra Cultiva
+            cultivate earth
           </motion.h1>
 
 

@@ -25,7 +25,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="md:col-span-3">
             <h4 className="text-lg font-bold text-zinc-950 mb-2">
-              Terra Cultiva <sup>©</sup>
+              cultivate earth <sup>©</sup>
             </h4>
             <p className="text-xs text-zinc-400 font-medium tracking-tight">
               San Fransisco, USA
@@ -97,7 +97,7 @@ const Footer = () => {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-[20vw] lg:text-[16vw] 2xl:text-[13.5vw] lg:text-nowrap font-medium leading-none tracking-tighter lg:my-10 text-green-900/90 select-none relative"
         >
-          Terra Cultiva{" "}
+          cultivate earth{" "}
           <sup className="space-font abolute -left-5 lg:-left-20 ">&copy;</sup>
         </motion.h1>
       </div>
@@ -106,10 +106,10 @@ const Footer = () => {
       <div className="container cursor-pointer mx-auto px-6 md:px-12 w-full mt-8">
         <div className="flex justify-between items-center text-sm tracking-wide text-zinc-300 pt-8 border-t border-zinc-50 ">
           <span className="hover:text-green-700 transition-all duration-200 ease-in">
-            ©{new Date().getFullYear()} Terra Cultiva
+            ©{new Date().getFullYear()} cultivate earth
           </span>
           <span className="hover:text-green-700 ease-in transition-all duration-200">
-            Terra Cultiva Agriculture
+            cultivate earth Agriculture
           </span>
         </div>
       </div>

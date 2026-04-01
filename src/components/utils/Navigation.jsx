@@ -36,7 +36,7 @@ const Navigation = () => {
 
         {/* Logo */}
         <div className='absolute left-[22%] lg:left-1/2 -translate-x-1/2 text-lg font-medium tracking-tighter uppercase cursor-pointer hidden lg:block'>
-          Terra Cultiva <sup>©</sup>
+          cultivate earth <sup>©</sup>
         </div>
 
         {/* CTA Button */}
@@ -138,7 +138,7 @@ const Navigation = () => {
               <div className='flex flex-col items-start md:items-end gap-2'>
                 <div className='flex flex-col items-start md:items-end opacity-40 hover:opacity-100 transition-opacity duration-500 cursor-default'>
                   <span className='text-[10px] uppercase tracking-[0.5em] text-zinc-500'>
-                    Terra Cultiva &copy; 2024
+                    cultivate earth &copy; 2024
                   </span>
                   <span className='text-xs uppercase tracking-[0.2em] font-light text-zinc-600'>
                     All Rights Reserved

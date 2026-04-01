@@ -40,7 +40,7 @@ const posts = [
   {
     title: "AgroTech Innovations: Revolutionizing Modern Farming",
     excerpt:
-      "Explore the transformation of Terra Cultiva as they transitioned from conventional to regenerative agriculture.",
+      "Explore the transformation of cultivate earth as they transitioned from conventional to regenerative agriculture.",
     image: "/images/blog-3.png",
     delay: 0.1,
   },
@@ -80,7 +80,7 @@ const servicesSubText =
   "  We offer a comprehensive range of services to support farmers and agricultural enthusiasts in cultivating success sustainably.";
 
 const aboutUsContent =
-  "At Terra Cultiva, we are passionate about sustainable agriculture and committed to providing high-quality products and services that nourish both people and the planet. With a focus on innovation,eco-friendly practices, and community engagement, we strive to be a driving force in the future of agriculture.";
+  "At cultivate earth, we are passionate about sustainable agriculture and committed to providing high-quality products and services that nourish both people and the planet. With a focus on innovation,eco-friendly practices, and community engagement, we strive to be a driving force in the future of agriculture.";
 
 const caseStudyContent =
   "   GreenFields AgroCo, a sprawling commercial farm nestled in the heart of the Midwest, embarked on a transformative journey to overcome complex challenges and enhance its agricultural operations. With hundreds of acres under cultivation, the farm sought a strategic partner to optimize crop management and embrace sustainable practices.";
